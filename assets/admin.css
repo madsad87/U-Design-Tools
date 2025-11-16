@@ -1,0 +1,90 @@
+.udt {
+  max-width: 960px;
+  background: #f7f9fb;
+  padding: 16px;
+  border: 1px solid #e2e7ed;
+  border-radius: 8px;
+}
+
+.udt__controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.udt__tabs {
+  display: flex;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.udt__tab {
+  padding: 6px 12px;
+  border: 1px solid #ccd0d4;
+  background: #f6f7f7;
+  cursor: pointer;
+  border-radius: 6px 6px 0 0;
+}
+
+.udt__tab.is-active {
+  background: #fff;
+  border-bottom: 2px solid #007cba;
+  font-weight: 600;
+  box-shadow: 0 -1px 6px rgba(0, 0, 0, 0.05);
+}
+
+.udt__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.udt-card {
+  border: 1px solid #e2e4e7;
+  padding: 12px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.05);
+}
+
+.udt-chip {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  margin-right: 6px;
+}
+
+.udt-chip.pass {
+  background: #e7f5e6;
+  color: #1f7a1f;
+}
+
+.udt-chip.fail {
+  background: #fff4f4;
+  color: #b12727;
+}
+
+.udt-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.udt-table th,
+.udt-table td {
+  border: 1px solid #ddd;
+  padding: 6px 8px;
+  vertical-align: top;
+  background: #fff;
+}
+
+.udt-table th {
+  background: #f6f7f7;
+  text-align: left;
+}
+
+.udt h1,
+.udt h2 {
+  margin-top: 0;
+}
